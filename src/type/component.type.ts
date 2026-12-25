@@ -23,6 +23,8 @@ export type TInfoBoxStyle = {
 };
 
 export type TPushPin = {
+  anchor?: { x: number; y: number };
+  onClick?: () => void;
   icon: string | any;
   location: TLocation;
   content: TContent;
